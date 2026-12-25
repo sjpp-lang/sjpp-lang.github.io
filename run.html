@@ -8,7 +8,7 @@
         <button onclick="run()">Execute!</button>
         <script type="module">
             import SJPP from "https://cdn.jsdelivr.net/npm/sjpp-lang@0.3.1/dist/sjpp.esm.js"
-            window.run() = async function {
+            window.run = async function () {
                 const cOde = document.getElementById("code").value
                 let rules = { enableConsole: true, customConsole: false }
                 await SJPP.exec(cOde, rules)
