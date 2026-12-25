@@ -7,7 +7,7 @@
         <textarea id="code"></textarea>
         <button onclick="run()">Execute!</button>
         <script type="module">
-            import SJPP from "https://cdn.jsdelivr.net/npm/sjpp-lang@0.3.0/dist/sjpp.umd.js"
+            import SJPP from "https://cdn.jsdelivr.net/npm/sjpp-lang@0.3.1/dist/sjpp.esm.js"
             async function run() {
                 const cOde = document.getElementById("code").value
                 const compiled = await SJPP.compile(cOde, {})
