@@ -5,7 +5,6 @@
     <body>
         <h1>SJP++ Runner</h1>
         <textarea id="code"></textarea>
-        <button onclick="run()">Execute!</button>
         <script type="module">
             import SJPP from "https://cdn.jsdelivr.net/npm/sjpp-lang@0.3.1/dist/sjpp.esm.js"
             async function run() {
@@ -14,5 +13,6 @@
                 await SJPP.exec(cOde, rules)
             }
         </script>
+        <button onclick="run()">Execute!</button>
     </body>
 </html>
