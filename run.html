@@ -12,7 +12,7 @@
             import SJPP from "https://cdn.jsdelivr.net/npm/sjpp-lang@0.3.1/dist/sjpp.esm.js"
             window.run = async function () {
                 const cOde = document.getElementById("code").value
-                let rules = { enableConsole: document.getElementById("enableConsole").value, customConsole: false }
+                let rules = { enableConsole: document.getElementById("enableConsole").checked, customConsole: false }
                 await SJPP.run(cOde, rules)
             }
         </script>
