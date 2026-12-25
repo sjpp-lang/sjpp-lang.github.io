@@ -10,8 +10,8 @@
             import SJPP from "https://cdn.jsdelivr.net/npm/sjpp-lang@0.3.1/dist/sjpp.esm.js"
             async function run() {
                 const cOde = document.getElementById("code").value
-                const compiled = await SJPP.compile(cOde, {})
-                eval(compiled)
+                let rules = { enableConsole: true, customConsole: false }
+                await SJPP.exec(cOde, rules)
             }
         </script>
     </body>
